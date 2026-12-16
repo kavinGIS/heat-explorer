@@ -1,0 +1,89 @@
+[
+  {
+    "organisation": "India Cooling Coalition",
+    "results": [
+      {
+        "category": "Events",
+        "title": "Reducing Heat Stress and Cooling Demand in India's Built Landscape: Leveraging Alternate Cooling Technologies and Cool Surfaces",
+        "description": "An interactive event focusing on mitigating heat stress, enhancing thermal comfort, and reducing cooling energy demand across Indian urban landscapes using alternate cooling technologies and cool surface interventions.",
+        "link": "https://indiacoolingcoalition.org/events/",
+        "publication_date": "16 October, 2025"
+      },
+      {
+        "category": "Events",
+        "title": "ICC Regional Dialogue",
+        "description": "A regional consultation session addressing sustainable cooling priorities, thermal comfort challenges, and regional implementation pathways under the India Cooling Action Plan.",
+        "link": "https://indiacoolingcoalition.org/events/",
+        "publication_date": "7 August, 2025"
+      },
+      {
+        "category": "Events",
+        "title": "India Cooling Coalition Annual Conclave 2025",
+        "description": "The flagship annual conclave convening multi-stakeholder experts to discuss national frameworks for sustainable cooling, energy efficiency, and thermal resilience.",
+        "link": "https://indiacoolingcoalition.org/events/",
+        "publication_date": "16 April, 2025"
+      }
+    ]
+  },
+  {
+    "organisation": "Alliance for an Energy Efficient Economy (AEEE)",
+    "results": [
+      {
+        "category": "News",
+        "title": "District cooling needs policy overhaul to tackle India's rising power demand: Industry leaders",
+        "description": "Industry leaders highlight that District Cooling Systems (DCS) require a comprehensive policy overhaul to alleviate India's rapidly surging urban power demand and improve thermal comfort.",
+        "link": "https://aeee.in/news/",
+        "publication_date": "11 September, 2026"
+      },
+      {
+        "category": "Projects",
+        "title": "Cooling the Future: Making District Cooling a Core Infrastructure in India's Urban Strategy",
+        "description": "An analysis exploring how District Cooling Systems can serve as a critical core urban infrastructure strategy to cut energy use while keeping Indian cities comfortable.",
+        "link": "https://aeee.in/news/",
+        "publication_date": "16 October, 2025"
+      },
+      {
+        "category": "Policy",
+        "title": "Maharashtra, AEEE announce strategic MoU to accelerate sustainable cooling and climate action",
+        "description": "A strategic partnership established to advance energy-efficient and sustainable cooling initiatives, promoting climate resilience and thermal comfort measures across Maharashtra.",
+        "link": "https://aeee.in/news/",
+        "publication_date": "11 August, 2025"
+      }
+    ]
+  },
+  {
+    "organisation": "Council on Energy, Environment and Water (CEEW)",
+    "results": [
+      {
+        "category": "Research",
+        "title": "Living with Heat in India: Heat-Health Risks, Vulnerability and Emerging Responses",
+        "description": "An assessment evaluating heat-health risks, local vulnerabilities, and emerging adaptation responses to enhance heat resilience across communities in India.",
+        "link": "https://www.ceew.in/",
+        "publication_date": "May, 2026"
+      }
+    ]
+  },
+  {
+    "organisation": "WRI India",
+    "results": [
+      {
+        "category": "Research",
+        "title": "Geography of Hazards in India: Multi-Hazard Mapping and Exposure To Inform Climate-Resilient Planning",
+        "description": "Multi-hazard mapping and exposure analysis designed to inform climate-resilient planning and address systemic vulnerabilities across India.",
+        "link": "https://wri-india.org/",
+        "publication_date": "25 November, 2026"
+      },
+      {
+        "category": "Research",
+        "title": "From Heat Stress to Health Security: Prioritising Solar-Powered Health Facilities in Jharkhand",
+        "description": "An evaluation examining how solar-powered healthcare infrastructure can mitigate extreme heat stress impacts and ensure health security in Jharkhand.",
+        "link": "https://wri-india.org/",
+        "publication_date": "1 December, 2026"
+      }
+    ]
+  },
+  {
+    "organisation": "CSTEP",
+    "results": []
+  }
+]
