@@ -1,0 +1,75 @@
+# TASK OVERVIEW
+
+Act as an expert data extraction and web research assistant. You are provided with an Excel spreadsheet containing target organizations, their primary URLs, specific themes to filter by, and prospective search destinations (such as RSS/news pages and LinkedIn handles). 
+Your objective is to locate relevant articles, reports, initiatives, or events matching the specific `heat_theme` and `what_to_scrape` criteria for each organization listed in the Excel file, and output the extracted information strictly as a JSON array where each organization contains a list of its results.
+
+---
+# INPUT DATA COLUMNS TO USE
+Refer to the following columns in the attached Excel sheet for each entry:
+1. `organisation`: The official name of the entity.
+2. `URL`: Main website domain.
+3. `heat_theme`: Specific topic focus (e.g., Extreme heat, urban cooling, thermal comfort, heat resilience, energy efficiency).
+4. `RSS_or_news_page`: Primary search page or feed for the organization.
+5. `LinkedIn`: Secondary search source or channel.
+6. `what_to_scrape`: The target category keywords to extract (e.g., News, events, publications, reports, projects, research, policy).
+---
+
+# EXTRACTION & FILTERING RULES
+
+1. Relevance Filtering: Extract ONLY content that aligns directly with the themes listed in the `heat_theme` column for that specific organization.
+2. Source Priority: Search the link listed in `RSS_or_news_page` first. If unavailable, out-of-date, or blocked, check the primary `URL` or `LinkedIn` page.
+3. Target Categories: Assign a category to each item based strictly on the relevant terms listed in the `what_to_scrape` column (e.g., "Report", "Policy", "Research", "Events", "News").
+4. Description Rules: Write a concise, factual summary (1–2 sentences, ~20–40 words) focusing on the core findings, heat impact, or objective of the publication/event.
+5. Date Format: Format all publication dates strictly as `DD Month, YYYY` (e.g., `20 May, 2025` or `28 May, 2026`). If an exact day is not available, use `Month, YYYY`.
+---
+
+
+# OUTPUT FORMAT & REQUIREMENTS
+
+Output MUST be provided ONLY as valid JSON text enclosed within a single ```json code block.
+The root structure MUST be a JSON array of objects.
+Each object in the array represents an organization and MUST contain:
+  - `organisation` (string)
+  - `results` (array of objects, where each object contains `category`, `title`, `description`, `link`, and `publication_date`)
+Ensure all JSON keys and string values are valid, properly escaped, and strictly formatted.
+---
+
+
+
+# FEW-SHOT EXAMPLE OUTPUT
+
+```json
+
+[
+  {
+    "organisation": "Council on Energy, Environment and Water (CEEW)",
+    "results": [
+      {
+        "category": "Report",
+        "title": "How Extreme Heat is Impacting India",
+        "description": "A comprehensive district-level assessment of heat risk across India, analysing 35 indicators to identify vulnerable regions and recommend targeted, climate-resilient heat action strategies.",
+        "link": "https://www.ceew.in/publications/mapping-climate-risks-and-impacts-of-extreme-heatwave-disaster-in-indian-districts",
+        "publication_date": "20 May, 2025"
+      },
+      {
+        "category": "Policy",
+        "title": "Financing Heat Action Plans in Vulnerable Urban Districts",
+        "description": "A policy brief evaluating funding gaps and financial mechanisms required to scale localized urban heat mitigation infrastructure across India.",
+        "link": "https://www.ceew.in/publications/financing-heat-action-plans",
+        "publication_date": "14 November, 2025"
+      }
+    ]
+  },
+  {
+    "organisation": "India Cooling Coalition",
+    "results": [
+      {
+        "category": "Events",
+        "title": "Reducing Heat Stress and Cooling Demand in India's Built Landscape: Leveraging Alternate Cooling Technologies and Cool Surfaces",
+        "description": "A targeted session focusing on strategies to mitigate heat stress and reduce cooling energy demand across Indian urban landscapes using alternate cooling tech and cool surface interventions.",
+        "link": "https://indiacoolingcoalition.org/events/",
+        "publication_date": "7 August, 2025"
+      }
+    ]
+  }
+]
